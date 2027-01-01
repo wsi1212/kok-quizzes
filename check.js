@@ -29,7 +29,7 @@ for (const q of d.quizzes || []) {
   if (q.end < new Date(Date.now() + 324e5).toISOString().slice(0, 10) && !q.res) warn.push(`${q.id}: 마감됐어요. 당첨 확인까지 남겨 두려면 그대로 두세요`);
 }
 /* 팔로우, 댓글 이벤트. 앱 0.6부터 카드가 끝난 화면에 나옵니다. 0.5까지의 앱은 이 항목을 읽지 않습니다 */
-const FMAX = { org: 40, prize: 40, todo: 40, ann: 40, annHow: 10, talk: 100, why: 200 }, FKNOWN = ['id', 'c', 'art', 'page', 'end', 'annDate', 'about', 'win', 'worth', ...Object.keys(FMAX)];
+const FMAX = { org: 40, prize: 40, todo: 40, ann: 40, annHow: 10, talk: 100, warn: 60, why: 200 }, FKNOWN = ['id', 'c', 'art', 'page', 'end', 'annDate', 'about', 'win', 'worth', ...Object.keys(FMAX)];
 if (d.follow !== undefined && !Array.isArray(d.follow)) bad.push('follow는 [] 모양이어야 해요');
 if ((d.follow || []).length > 300) bad.push('follow는 300개까지예요');
 for (const q of Array.isArray(d.follow) ? d.follow : []) {

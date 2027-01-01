@@ -1,7 +1,8 @@
 {
 "v": 1,
-"at": "2027-01-02T06:20:00+09:00",
+"at": "2027-01-02T07:15:00+09:00",
 "quizzes": [
+{"id":"daegu385","c":"y","art":"card2","org":"대구광역시","name":"금주의 퀴즈 제385회","page":"https://www.daegu.go.kr/front/quiz/responseQuiz.do?round=385","form":"https://www.daegu.go.kr/front/quiz/responseQuiz.do?round=385","hosts":["www.daegu.go.kr"],"end":"2027-01-03","prize":"모바일상품권 5천원","win":0,"ann":"월요일에 문자로 안내","annHow":"sms","q":"대구형 대중교통 요금 할인제인 ‘D-○○’를 2027년 3월부터 시행한다.","a":"패스","key":"답:|시행한다","why":"대구시가 3월부터 시행하는 ‘D-패스’예요. 세계일보 12월 30일 기사에서 확인했어요.","need":["n","p"],"pick":"성별, 연령, 거주지역","self":"성별, 연령, 거주지역 고르기, 동의, 응모하기","keep":"등록일부터 2년 보관","note":"대구에 살지 않아도 되고, 거주지역은 ‘기타’를 고르면 돼요."},
 {"id":"keit38","c":"s","art":"latte","org":"한국산업기술기획평가원","name":"테크 포커스 38호 독자 퀴즈",
  "page":"https://www.techfocus.kr/quiz.php","form":"https://www.techfocus.kr/quiz.php","hosts":["techfocus.kr"],
  "end":"2027-01-09","about":1,"prize":"커피 교환권","win":20,"ann":"발표일 미기재",
@@ -67,5 +68,27 @@
  "why":"뜻이 맞고 초성도 여덟 글자 모두 맞아요.",
  "memoQ":"152호를 읽은 소감","memos":["AI 업무 이야기가 유익했어요","AI 활용 내용이 흥미로웠어요","다음 호도 기대할게요!"],
  "need":["n","p"],"self":"이메일 기록 체크, 동의, 제출","keep":"경품 제공일까지 보관","diff":"구글 이메일도 함께 제출돼요. ‘옵션 1’은 비워두세요.","note":"마감일은 모음 글에 적힌 날짜예요."}
+],
+"follow": [
+{"id":"joongna1528","c":"y","art":"card2","org":"중고나라","prize":"네이버페이 30만원, 스타벅스, CU","win":54,"worth":300000,"page":"https://web.joongna.com/event/1528","end":"2027-01-10","todo":"빈칸 정답과 한 줄 댓글","annDate":"2027-01-15","ann":"1월 15일 발표","warn":"중고나라 로그인 필요","why":"중고나라 이벤트 페이지에서 기간과 경품을 확인"},
+{"id":"homelearn26","c":"p","art":"chicken","org":"홈런","prize":"신세계 상품권 5만원, 배민, 치킨","win":330,"worth":50000,"page":"https://home-learn.co.kr/event/evt26H2CfExpEdu.do","end":"2027-01-31","todo":"영상 빈칸 정답과 응원 댓글","annDate":"2027-02-11","ann":"2월 11일 발표","why":"홈런 이벤트 페이지에서 기간과 경품을 확인"},
+{"id":"mohwdrama","c":"s","art":"gift","org":"보건복지부","prize":"네이버페이 1만원, 5천원","win":100,"worth":10000,"page":"https://www.youtube.com/watch?v=viOTrCBEDos","end":"2027-01-03","todo":"구독하고 영상에 댓글","annDate":"2027-01-06","ann":"1월 6일 발표","why":"보건복지부 누리집 글에서 기간, 경품, 영상 주소를 확인"},
+{"id":"giftcar1","c":"m","art":"gift","org":"현대자동차그룹 기프트카","prize":"네이버페이 1만원","win":100,"worth":10000,"page":"https://www.youtube.com/watch?v=EMAfgzvm8Yg","end":"2027-01-10","todo":"영상에 댓글 달기","annDate":"2027-01-21","ann":"1월 21일 유튜브 발표","why":"기프트카 누리집에서 기간, 경품, 영상 주소를 확인"},
+{"id":"giftcar2","c":"m","art":"card2","org":"현대자동차그룹 기프트카","prize":"올리브영 1만원","win":100,"worth":10000,"page":"https://www.youtube.com/watch?v=PLZFjtstRHI","end":"2027-01-10","todo":"영상에 응원 댓글 달기","annDate":"2027-01-21","ann":"1월 21일 유튜브 발표","why":"기프트카 누리집에서 기간, 경품, 영상 주소를 확인"},
+{"id":"giftcar3","c":"m","art":"gift","org":"현대자동차그룹 기프트카","prize":"애플워치 SE 3, 키보드, 다이소 1만원","win":54,"worth":10000,"page":"https://www.gift-car.kr/","end":"2027-01-10","todo":"카드 만들어 인스타에 공유, 응모","annDate":"2027-01-21","ann":"1월 21일 개별 안내","warn":"본인 사진 사용, 네이버나 카카오 로그인","why":"기프트카 누리집에서 확인. 금액은 페이지에 적힌 다이소 1만원 기준"},
+{"id":"icdementia","c":"o","art":"latte","org":"인천광역치매센터","prize":"기프티콘 7천원, 1만원","win":31,"worth":10000,"page":"https://www.incheon.go.kr/IC010601/3098407","end":"2027-01-31","todo":"카카오 채널 추가, 인증샷 보내기","why":"인천시 누리집 글에서 기간과 경품을 확인"},
+{"id":"ieum157","c":"s","art":"ice","org":"한국장애인문화예술원","prize":"메가커피 5천원권","win":100,"worth":5000,"page":"https://www.ieum.or.kr/user/notice/view.do?idx=157","end":"2027-01-10","todo":"채널 추가, 팔로우, 캡처해서 폼 제출","annDate":"2027-01-18","ann":"1월 18일 발표","why":"이음온라인 공지에서 기간과 경품을 확인"},
+{"id":"fis5253","c":"p","art":"gift","org":"한국재정정보원","prize":"5천원 상당 경품","win":100,"worth":5000,"page":"https://fis.kr/ko/notification/notice?articleSeq=5253","end":"2027-01-20","todo":"영상 보고 퀴즈 폼 제출, 댓글","annDate":"2027-02-03","ann":"2월 3일 발표","talk":"참여 완료","why":"재정정보원 공지에서 기간과 경품을 확인"},
+{"id":"fis5252","c":"p","art":"gift","org":"한국재정정보원","prize":"5천원 상당 경품","win":100,"worth":5000,"page":"https://fis.kr/ko/notification/notice?articleSeq=5252","end":"2027-01-20","todo":"사이트 써 보고 후기 폼 제출, 댓글","annDate":"2027-02-03","ann":"2월 3일 발표","talk":"참여 완료","why":"재정정보원 공지에서 기간과 경품을 확인"},
+{"id":"khoa27","c":"s","art":"sea","org":"국립해양조사원","prize":"2027 바다갈라짐 안내 책자","win":300,"worth":0,"page":"https://blog.naver.com/ocean_khoa","end":"2027-01-08","todo":"블로그 이벤트 글에 댓글","why":"해양수산부 보도자료에서 기간과 블로그 주소를 확인. 약 300부"},
+{"id":"ulleung26","c":"o","art":"chicken","org":"울릉군","prize":"롯데리아 세트, 스타벅스","win":150,"worth":0,"page":"https://eventworld.co.kr/ulleung_winter?view=event","end":"2027-01-10","todo":"이름, 번호 적고 카카오톡으로 공유","annDate":"2027-01-13","ann":"1월 13일 개별 발송","annHow":"sms","why":"울릉 윈터문화여행 이벤트 페이지에서 확인"},
+{"id":"korail0105","c":"y","art":"gift","org":"한국철도공사","prize":"관광열차 편도 이용권 2매","win":100,"worth":0,"page":"https://www.instagram.com/korail_official_/","end":"2027-01-05","todo":"타고 싶은 열차와 이유 댓글, 폼 제출","ann":"1월 14일부터 문자 발송","annHow":"sms","warn":"코레일 회원만","why":"코레일 보도자료에서 기간, 경품, 인스타 계정을 확인"},
+{"id":"bokdam","c":"p","art":"cake","org":"한국사회보장정보원","prize":"투썸 조각케이크","win":40,"worth":0,"page":"https://www.instagram.com/p/Dhex52oGJCO/","end":"2027-01-10","todo":"카카오 채널 추가, 친구 태그 댓글","annDate":"2027-01-15","ann":"1월 15일 발표","why":"보건복지부 누리집 글에서 기간, 경품, 게시글 주소를 확인"},
+{"id":"jobaward12","c":"p","art":"cake","org":"중앙취업지원센터","prize":"파리바게뜨 조각케이크","win":20,"worth":0,"page":"https://docs.google.com/forms/d/e/1FAIpQLScyZuRVYlD6II-t5_0tTnl0PVIojKyfU93chzs_D1RQPATy_Q/viewform","end":"2027-01-04","todo":"SNS 팔로우, 댓글, 폼 제출","annDate":"2027-01-08","ann":"1월 8일 발표","why":"센터 이름의 참여 폼에서 기간과 경품을 확인"},
+{"id":"instiz3065","c":"m","art":"art","org":"인스티즈","prize":"'약사의 혼잣말' 시사회 2석","win":25,"worth":0,"page":"https://www.instiz.net/notice/3065","end":"2027-01-11","todo":"예고편 보고 기대평 댓글","annDate":"2027-01-12","ann":"1월 12일 알림","warn":"1월 14일 저녁 서울 용산. 안 가면 1년 참여 제한","why":"인스티즈 공지에서 확인"},
+{"id":"instiz3064","c":"m","art":"art","org":"인스티즈","prize":"영화음악 공연 초대 2석","win":15,"worth":0,"page":"https://www.instiz.net/notice/3064","end":"2027-01-08","todo":"기대평 댓글","annDate":"2027-01-09","ann":"1월 9일 알림","warn":"1월 16일 서울 예술의전당. 안 가면 1년 참여 제한","why":"인스티즈 공지에서 확인"},
+{"id":"instiz3062","c":"m","art":"art","org":"인스티즈","prize":"영화 '이상 가족' 시사회 2석","win":15,"worth":0,"page":"https://www.instiz.net/notice/3062","end":"2027-01-10","todo":"예고편 보고 기대평 댓글","annDate":"2027-01-11","ann":"1월 11일 알림","warn":"1월 13일 저녁 서울 용산. 안 가면 1년 참여 제한","why":"인스티즈 공지에서 확인"},
+{"id":"instiz3063","c":"m","art":"gift","org":"인스티즈","prize":"어벤져스 모자, 티셔츠, 다이어리","win":10,"worth":0,"page":"https://www.instiz.net/notice/3063","end":"2027-01-10","todo":"티켓 사진과 리뷰 댓글","annDate":"2027-01-11","ann":"1월 11일 알림","warn":"영화를 본 티켓이 있어야 해요","why":"인스티즈 공지에서 확인"},
+{"id":"flypal27","c":"y","art":"sea","org":"필리핀항공","prize":"마닐라 왕복 항공권 2매","win":2,"worth":0,"page":"https://www.instagram.com/flypalkr/","end":"2027-01-10","todo":"팔로우, 친구 태그 댓글, 폼 제출","annDate":"2027-01-15","ann":"1월 15일 발표","why":"필리핀항공 보도자료에서 기간, 경품, 계정을 확인"}
 ]
 }
