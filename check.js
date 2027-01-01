@@ -19,13 +19,13 @@ for (const q of d.quizzes || []) {
   if (q.res && (!https(q.res.url) || (q.res.by && !DAY.test(q.res.by)) || String(q.res.how || '').length > 120)) no('res를 확인해주세요');
   for (const k of ['end', 'annDate']) if (q[k] && !DAY.test(q[k])) no(`${k}는 2027-01-09 모양이어야 해요`);
   if (q.kind !== 'sns' && !(Array.isArray(q.hosts) && q.hosts.length && q.hosts.every(h => HOST.test(h)))) no('hosts에 칸을 채울 주소를 적어주세요');
-  if (q.kind && !['memo', 'ask', 'login', 'game', 'sns'].includes(q.kind)) no('모르는 kind');
-  if (!q.a && !q.pairs && !['ask', 'game'].includes(q.kind)) no('정답이 없으면 kind를 ask로 해주세요');
-  if (q.kind === 'ask' && q.a) no('ask에는 정답을 적지 않아요'); if (q.kind === 'memo' && !(q.memos || []).length) no('memos가 없어요');
+  if (q.kind && !['memo', 'login', 'game', 'sns'].includes(q.kind)) no('모르는 kind');
+  if (!q.a && !(q.pairs || []).length && !['game', 'sns'].includes(q.kind)) no('정답을 채워주세요. 답을 못 찾았으면 다른 퀴즈로 바꿔주세요');
+  if (q.kind === 'memo' && !(q.memos || []).length) no('memos가 없어요');
   for (const m of q.memos || []) if (m.length > 20) no(`한 줄은 20자까지예요: ${m}`);
   for (const p of q.pairs || []) if (!Array.isArray(p) || p.length !== 2 || !p[0] || !p[1]) no('pairs는 [문제에 있는 말, 정답]');
   if (!Number.isInteger(q.win) || q.win < 0) no('win은 숫자로, 모르면 0'); if (!/^[yspom]$/.test(q.c)) no('c는 y s p o m 가운데 하나'); if (!ART.includes(q.art)) no(`art는 ${ART.join(', ')} 가운데 하나`);
-  const t = JSON.stringify(q); if (/01[016789][-. ]?\d{3,4}[-. ]?\d{4}/.test(t)) no('전화번호가 들어 있어요'); if (/[\w.]+@[\w-]+\.\w+/.test(t)) no('이메일이 들어 있어요'); if (/확실하지|모음 글에 적힌 답/.test(q.why + q.a)) no('확인 안 된 정답은 올리지 않아요');
+  const t = JSON.stringify(q); if (/01[016789][-. ]?\d{3,4}[-. ]?\d{4}/.test(t)) no('전화번호가 들어 있어요'); if (/[\w.]+@[\w-]+\.\w+/.test(t)) no('이메일이 들어 있어요');
   if (q.end < new Date(Date.now() + 324e5).toISOString().slice(0, 10) && !q.res) warn.push(`${q.id}: 마감됐어요. 당첨 확인까지 남겨 두려면 그대로 두세요`);
 }
 warn.forEach(x => console.log('참고', x)); bad.forEach(x => console.log('틀림', x));

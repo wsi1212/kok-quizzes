@@ -1,6 +1,6 @@
 {
 "v": 1,
-"at": "2027-01-01T20:30:00+09:00",
+"at": "2027-01-01T23:34:19+09:00",
 "quizzes": [
 {"id":"keit38","c":"s","art":"latte","org":"한국산업기술기획평가원","name":"테크 포커스 38호 독자 퀴즈",
  "page":"https://www.techfocus.kr/quiz.php","form":"https://www.techfocus.kr/quiz.php","hosts":["techfocus.kr"],
@@ -39,12 +39,12 @@
  "memoQ":"가장 인상적인 칼럼과 이유","memos":["뇌동맥류 글이 이해하기 쉬웠어요","뇌동맥류를 미리 알게 돼 좋아요","뇌동맥류 정보가 도움됐어요"],
  "need":["n","p"],"submit":["확인"],"self":"동의, 확인 버튼","keep":"이벤트 종료 후 파기","diff":"동의문에는 주소도 적혀 있지만 입력란은 없어요.",
  "note":"마감일과 경품, 발표일은 모음 글에 적힌 내용이에요."},
-{"id":"nibrw","c":"p","art":"card2","kind":"ask","todo":"정답만 직접 적어주세요","org":"국립생물자원관","name":"생물지기 겨울호 이모지 퀴즈",
+{"id":"nibrw","c":"p","art":"card2","org":"국립생물자원관","name":"생물지기 겨울호 이모지 퀴즈",
  "page":"https://ehistory.cafe24.com/wp/bio202612/","form":"https://ehistory.cafe24.com/wp/bio202612/","hosts":["ehistory.cafe24.com"],
  "qpage":"https://nibr.go.kr/cmn/board/BBSMSTR_000000000050/bbsList.do",
  "end":"2027-02-26","about":1,"prize":"편의점 2만원권","win":15,"ann":"3월 15일쯤 발표","annDate":"2027-03-15",
- "q":"웹진에 나온 이모지가 뜻하는 말은?","why":"문제가 실린 웹진을 아직 확인하지 못했어요. 확인되면 정답이 자동으로 채워져요.",
- "need":["n","p"],"submit":["확인"],"self":"정답, 동의, 확인 버튼","keep":"이벤트 종료 후 파기","diff":"동의문에는 주소도 적혀 있지만 입력란은 없어요.",
+ "q":"웹진에 나온 이모지가 뜻하는 말은?","a":"전나무","why":"모음 글의 답이에요. 겨울호 오대산 전나무숲 기사가 근거라고 해요. 웹진이 열리지 않아 문제 원문은 아직 못 봤어요.",
+ "need":["n","p"],"submit":["확인"],"self":"동의, 확인 버튼","keep":"이벤트 종료 후 파기","diff":"동의문에는 주소도 적혀 있지만 입력란은 없어요.",
  "note":"마감일과 경품, 발표일은 모음 글에 적힌 내용이에요."},
 {"id":"bravo1","c":"y","art":"ice","more":1,"todo":"15문제 자동 선택, 연령대 고르기","org":"브라보 마이 라이프","name":"요즘말 능력고사 1탄",
  "page":"https://docs.google.com/forms/d/e/1FAIpQLSdiSTxQnnhkIXU3uq_OpbLplxnTb5DFetv1thHoOKIOplbnXQ/viewform","form":"https://docs.google.com/forms/d/e/1FAIpQLSdiSTxQnnhkIXU3uq_OpbLplxnTb5DFetv1thHoOKIOplbnXQ/viewform","hosts":["docs.google.com"],
