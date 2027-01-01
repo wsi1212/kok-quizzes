@@ -1,6 +1,6 @@
 {
 "v": 1,
-"at": "2027-01-01T23:55:00+09:00",
+"at": "2027-01-02T06:20:00+09:00",
 "quizzes": [
 {"id":"keit38","c":"s","art":"latte","org":"한국산업기술기획평가원","name":"테크 포커스 38호 독자 퀴즈",
  "page":"https://www.techfocus.kr/quiz.php","form":"https://www.techfocus.kr/quiz.php","hosts":["techfocus.kr"],
@@ -59,7 +59,7 @@
  "end":"2027-01-10","prize":"모바일 상품권 2만원","win":10,"ann":"다음 달 강서구보에서 발표",
  "q":"건설 현장을 체계적이고 투명하게 관리하려고 시범 도입하는 ‘000’ 건설기술은?","a":"스마트","key":"건설기술|000",
  "why":"강서구가 11월 25일에 알린 스마트 건설기술 시범 도입 소식과 맞아요.",
- "need":["n","p"],"self":"동의, 제출","keep":"구글폼에서 확인해주세요","diff":"구글 로그인이 필요해요.","note":"경품 금액과 당첨 인원은 모음 글에 적힌 내용이에요."},
+ "need":["n","p"],"self":"동의, 제출","keep":"구글폼에서 확인해주세요","diff":"구글 계정으로 응모돼요.","note":"경품 금액과 당첨 인원은 모음 글에 적힌 내용이에요."},
 {"id":"klid152","c":"p","art":"pizza","more":1,"kind":"login","todo":"구글 로그인, 한 줄 소감","org":"한국지역정보개발원","name":"지역정보화 152호 초성퀴즈",
  "page":"https://docs.google.com/forms/d/e/1FAIpQLSexYEPikhLbbbAys4K_UfFzZ0Aefb_NIMwJ9pQpbVC2iDSvAQ/viewform","form":"https://docs.google.com/forms/d/e/1FAIpQLSexYEPikhLbbbAys4K_UfFzZ0Aefb_NIMwJ9pQpbVC2iDSvAQ/viewform","hosts":["docs.google.com"],
  "end":"2027-01-03","about":1,"prize":"피자 기프티콘","win":6,"ann":"개별 안내","annHow":"sms",
