@@ -28,5 +28,21 @@ for (const q of d.quizzes || []) {
   const t = JSON.stringify(q); if (/01[016789][-. ]?\d{3,4}[-. ]?\d{4}/.test(t)) no('전화번호가 들어 있어요'); if (/[\w.]+@[\w-]+\.\w+/.test(t)) no('이메일이 들어 있어요');
   if (q.end < new Date(Date.now() + 324e5).toISOString().slice(0, 10) && !q.res) warn.push(`${q.id}: 마감됐어요. 당첨 확인까지 남겨 두려면 그대로 두세요`);
 }
+/* 팔로우, 댓글 이벤트. 앱 0.6부터 카드가 끝난 화면에 나옵니다. 0.5까지의 앱은 이 항목을 읽지 않습니다 */
+const FMAX = { org: 40, prize: 40, todo: 40, ann: 40, annHow: 10, talk: 100, why: 200 }, FKNOWN = ['id', 'c', 'art', 'page', 'end', 'annDate', 'about', 'win', 'worth', ...Object.keys(FMAX)];
+if (d.follow !== undefined && !Array.isArray(d.follow)) bad.push('follow는 [] 모양이어야 해요');
+if ((d.follow || []).length > 300) bad.push('follow는 300개까지예요');
+for (const q of Array.isArray(d.follow) ? d.follow : []) {
+  const no = t => bad.push(`follow ${q.id}: ${t}`);
+  if (!/^[a-z0-9_-]{2,30}$/.test(q.id)) no('id는 영어 소문자와 숫자로'); if (ids.has(q.id)) no('id가 겹쳐요'); ids.add(q.id);
+  for (const k in q) if (!FKNOWN.includes(k)) no(`모르는 항목 ${k}`);
+  for (const k of ['org', 'prize', 'page', 'end', 'why']) if (!q[k]) no(`${k}가 없어요`);
+  for (const k in FMAX) if (q[k] !== undefined && (typeof q[k] !== 'string' || q[k].length > FMAX[k])) no(`${k}는 ${FMAX[k]}자까지예요`);
+  if (q.page && !https(q.page)) no('page는 https 주소여야 해요');
+  for (const k of ['end', 'annDate']) if (q[k] && !DAY.test(q[k])) no(`${k}는 2027-01-09 모양이어야 해요`);
+  if (!Number.isInteger(q.win) || q.win < 0) no('win은 숫자로, 모르면 0'); if (!Number.isInteger(q.worth) || q.worth < 0) no('worth는 한 사람이 받는 경품의 대략 금액(원), 모르면 0');
+  if (!/^[yspom]$/.test(q.c)) no('c는 y s p o m 가운데 하나'); if (!ART.includes(q.art)) no('art를 확인해주세요');
+  const t = JSON.stringify(q); if (/01[016789][-. ]?\d{3,4}[-. ]?\d{4}/.test(t)) no('전화번호가 들어 있어요'); if (/[\w.]+@[\w-]+\.\w+/.test(t)) no('이메일이 들어 있어요');
+}
 warn.forEach(x => console.log('참고', x)); bad.forEach(x => console.log('틀림', x));
-console.log(bad.length ? `고칠 곳 ${bad.length}개` : `이상 없음, 퀴즈 ${d.quizzes.length}곳`); process.exit(bad.length ? 1 : 0);
+console.log(bad.length ? `고칠 곳 ${bad.length}개` : `이상 없음, 퀴즈 ${d.quizzes.length}곳, 팔로우 이벤트 ${(d.follow || []).length}곳`); process.exit(bad.length ? 1 : 0);
