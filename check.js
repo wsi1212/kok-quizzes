@@ -2,7 +2,8 @@
 'use strict';
 const d = JSON.parse(require('fs').readFileSync(__dirname + '/quizzes.json', 'utf8')), bad = [], warn = [];
 const MAX = { org: 40, name: 60, q: 240, a: 80, key: 120, why: 200, memoQ: 60, todo: 40, prize: 40, ann: 40, annHow: 10, pick: 30, self: 80, warn: 120, keep: 60, diff: 120, note: 120 };
-const KNOWN = ['id', 'c', 'art', 'kind', 'page', 'form', 'qpage', 'annPage', 'hosts', 'end', 'annDate', 'about', 'win', 'alias', 'pairs', 'need', 'submit', 'flat', 'more', 'human', 'memos', 'res', ...Object.keys(MAX)];
+const KNOWN = ['id', 'c', 'art', 'kind', 'page', 'form', 'qpage', 'annPage', 'hosts', 'end', 'annDate', 'about', 'win', 'alias', 'pairs', 'need', 'submit', 'flat', 'more', 'human', 'memos', 'res', 'etc', ...Object.keys(MAX)];
+const CITY = '서울 부산 대구 인천 광주 대전 울산 세종 경기 강원 충북 충남 전북 전남 경북 경남 제주'.split(' ');
 const ART = ['latte', 'cake', 'gift', 'card2', 'mug', 'ice', 'pizza', 'chicken', 'book', 'rice', 'umb', 'lamp', 'sea', 'art'], DAY = /^20\d\d-(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])$/, HOST = /^[a-z0-9-]+(\.[a-z0-9-]+)+$/;
 const https = v => { try { const u = new URL(v); return u.protocol === 'https:' && !u.username && !u.port; } catch (_) { return false; } };
 if (d.v !== 1) bad.push('v는 1이어야 해요');
@@ -22,6 +23,7 @@ for (const q of d.quizzes || []) {
   if (q.kind && !['memo', 'login', 'game', 'sns'].includes(q.kind)) no('모르는 kind');
   if (!q.a && !(q.pairs || []).length && !['game', 'sns'].includes(q.kind)) no('정답을 채워주세요. 답을 못 찾았으면 다른 퀴즈로 바꿔주세요');
   if (q.kind === 'memo' && !(q.memos || []).length) no('memos가 없어요');
+  if (q.etc && !(Array.isArray(q.etc) && q.etc.length === 2 && CITY.includes(q.etc[0]) && typeof q.etc[1] === 'string' && q.etc[1] && q.etc[1].length <= 20)) no('etc는 ["대구", "기타"]처럼 [시도, 나머지가 고를 보기]');
   for (const m of q.memos || []) if (m.length > 20) no(`한 줄은 20자까지예요: ${m}`);
   for (const p of q.pairs || []) if (!Array.isArray(p) || p.length !== 2 || !p[0] || !p[1]) no('pairs는 [문제에 있는 말, 정답]');
   if (!Number.isInteger(q.win) || q.win < 0) no('win은 숫자로, 모르면 0'); if (!/^[yspom]$/.test(q.c)) no('c는 y s p o m 가운데 하나'); if (!ART.includes(q.art)) no(`art는 ${ART.join(', ')} 가운데 하나`);
