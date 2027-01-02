@@ -1,6 +1,6 @@
 {
 "v": 1,
-"at": "2027-01-02T09:00:00+09:00",
+"at": "2027-01-02T18:59:00+09:00",
 "quizzes": [
 {"id":"daegu385","c":"y","art":"card2","org":"대구광역시","name":"금주의 퀴즈 제385회","page":"https://www.daegu.go.kr/front/quiz/responseQuiz.do?round=385","form":"https://www.daegu.go.kr/front/quiz/responseQuiz.do?round=385","hosts":["www.daegu.go.kr"],"end":"2027-01-03","prize":"모바일상품권 5천원","win":0,"ann":"월요일에 문자로 안내","annHow":"sms","q":"대구형 대중교통 요금 할인제인 ‘D-○○’를 2027년 3월부터 시행한다.","a":"패스","key":"답:|시행한다","why":"대구시가 3월부터 시행하는 ‘D-패스’예요. 세계일보 12월 30일 기사에서 확인했어요.","need":["n","p"],"pick":"성별, 연령, 거주지역","etc":["대구","기타"],"self":"성별, 연령, 거주지역 확인, 동의, 응모하기","keep":"등록일부터 2년 보관","note":"대구에 살지 않아도 되고, 거주지역은 ‘기타’를 고르면 돼요."},
 {"id":"keit38","c":"s","art":"latte","org":"한국산업기술기획평가원","name":"테크 포커스 38호 독자 퀴즈",
@@ -11,6 +11,13 @@
  "need":["n","p","e"],"submit":["신청하기"],"pick":"직업","self":"동의, 직업 확인, 신청하기 버튼",
  "warn":"직업은 연구수행자, 중·고등학생, 대학생, 교직원 중에서 골라야 해요.",
  "keep":"상품 발송 후 14일 이내 파기","diff":"한국경제매거진에도 전화번호가 제공돼요.","note":"마감일은 공식 페이지에 없어서 모음 글에 적힌 날짜예요."},
+{"id":"donghak2701","c":"m","art":"gift","org":"동학농민혁명기념재단","name":"1월 홈페이지 퀴즈 이벤트",
+ "page":"https://www.1894.or.kr/main/?menu=346&mode=write&no=24","form":"https://www.1894.or.kr/main/?menu=346&mode=write&no=24","hosts":["1894.or.kr"],
+ "end":"2027-01-25","prize":"올리브영 1만원권","win":30,"ann":"당첨자 개별 연락","annHow":"sms",
+ "q":"해월 최시형 선생에 대한 설명으로 올바른 것은?","a":"동학 제2대 교주",
+ "why":"한국민족문화대백과사전이 최시형을 ‘조선후기 동학의 제2대 교주’라고 설명해요.",
+ "need":["n","p"],"flat":1,"submit":["응모하기"],"self":"동의, 응모하기 버튼","keep":"경품 발송 목적으로만 쓰고 폐기",
+ "diff":"동의문에는 생년월일, 통신사도 적혀 있지만 입력란은 이름과 번호뿐이에요."},
 {"id":"kyowon27w","c":"o","art":"pizza","org":"교원 빨간펜","name":"겨울독서 비밀 암호 찾기",
  "page":"https://www.kyowonedu.com/KEP/EVT/2026/WINTERCODE.jsp","form":"https://www.kyowonedu.com/KEP/EVT/2026/WINTERCODE.jsp","hosts":["kyowonedu.com"],
  "end":"2027-01-10","prize":"피자, 케이크, 라떼","win":35,"ann":"문자로 개별 안내","annHow":"sms",
